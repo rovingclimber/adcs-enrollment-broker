@@ -25,14 +25,17 @@ require identical file bytes and public manifest hash before publication.
 ## Documentation build
 
 Documentation remains Markdown and Mermaid in Git. CI builds it with MkDocs
-Material 9.6.20 from a digest-pinned image and parses every diagram with Mermaid
-CLI 11.9.0 from a separately digest-pinned image. The build runs in strict mode;
-the offline checker also validates local links and heading fragments.
+Material 9.8.1 from hash-locked Python wheels and parses every diagram with
+Mermaid CLI 12.2.0 from its npm lockfile. Both build bases are digest pinned;
+the Node job verifies its npm bootstrap and uses exact signed Chromium packages.
+The build runs in strict mode; the offline checker also validates local links
+and heading fragments. Independent scans check the installed documentation
+package inventories. See tools/docs/README.md for local build commands.
 
 Generated `site/` and diagram renders are CI artifacts, not reviewed source.
-GitHub Pages is deliberately inactive. A future public-repository change may
-add a least-privilege, SHA-pinned Pages workflow after an owner enables Pages
-and validates the exact mirror.
+Publishing the generated site to GitHub Pages is separate from publishing a
+broker container. Use the tested static site output; publication does not
+deploy an enrollment service or change certificate policy.
 
 ## Build the protected CI artifact
 

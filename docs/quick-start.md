@@ -33,11 +33,13 @@ Use a reviewed immutable digest for a controlled deployment.
 
 ## Build the documentation
 
-CI uses an immutable MkDocs Material container. With a local MkDocs Material
-9.6.20 installation, run:
+CI installs the locked MkDocs dependencies on a digest-pinned build base.
+With Python 3.12 on Linux amd64, use the same verified wheel lock:
 
 ```bash
-mkdocs build --strict -f mkdocs.yml
+python3 -m venv .docs-venv
+.docs-venv/bin/python -m pip install --require-hashes --only-binary=:all: -r tools/docs/requirements.txt
+.docs-venv/bin/python -m mkdocs build --strict -f mkdocs.yml
 python3 tools/check-doc-links.py .
 ```
 

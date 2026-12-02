@@ -38,7 +38,7 @@ def main() -> int:
             "only stable semantic-version releases may publish")
     require("secrets.DOCKERHUB_USERNAME" in text and "secrets.DOCKERHUB_TOKEN" in text,
             "Docker Hub credentials must come from GitHub secrets")
-    require("aquasec/trivy:0.76.2@sha256:" in text,
+    require("aquasec/trivy:0.77.0@sha256:" in text,
             "the vulnerability scanner must remain digest pinned")
     require(text.index("Scan the exact local image") < text.index("Recheck CodeQL before publication") <
             text.index("Log in to Docker Hub") <

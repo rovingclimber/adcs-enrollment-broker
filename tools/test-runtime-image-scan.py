@@ -92,7 +92,7 @@ def main() -> int:
         }
         write(root / "report.json", report)
         (root / "digest.txt").write_text("sha256:" + "2" * 64 + "\n", encoding="ascii")
-        (root / "version.txt").write_text("Version: 0.76.2\n", encoding="ascii")
+        (root / "version.txt").write_text("Version: 0.77.0\n", encoding="ascii")
         invoke(root, True)
         evidence = json.loads((root / "evidence.json").read_text())
         if evidence.get("sourceCommit") != commit or evidence.get("blockingVulnerabilities") != 0:
@@ -156,6 +156,13 @@ def main() -> int:
         image_case((good,), True)
         if json.loads((root / "evidence.json").read_text())["image"].get("apiDllSha256") != api_digest:
             raise AssertionError("private evidence omitted the verified API DLL digest")
+        plain_archive = (root / "image.tar").read_bytes()
+        compressed_archive = gzip.compress(plain_archive, mtime=0)
+        (root / "image.tar").write_bytes(compressed_archive)
+        invoke(root, True)
+        if json.loads((root / "evidence.json").read_text())["image"]["archiveSha256"] != hashlib.sha256(compressed_archive).hexdigest():
+            raise AssertionError("compressed image transport was not bound to its actual bytes")
+        (root / "image.tar").write_bytes(plain_archive)
 
         image_case((swapped,), False, "DLL digest does not match provenance")
         image_case((swapped,), False, "layer digest does not match the configuration", configured_layers=(good,))
@@ -173,7 +180,7 @@ def main() -> int:
         write(root / "provenance.json", provenance)
         invoke(root, False, "no valid broker API DLL digest")
 
-        print("Runtime image assurance contracts passed: 17.")
+        print("Runtime image assurance contracts passed: 18.")
     return 0
 
 

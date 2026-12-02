@@ -1,5 +1,5 @@
 {
-  "fileCount": 236,
+  "fileCount": 246,
   "files": [
     {
       "mode": "100644",
@@ -22,13 +22,13 @@
     {
       "mode": "100644",
       "path": ".github/workflows/codeql.yml",
-      "sha256": "9cf5d12e8595a961682a27aab5aa654f3cd12d1fca312e7ebfeff9c7af027bd8",
+      "sha256": "647a90d3c2454bf59f91055ae9268e21b5fc4cf70b22d113384b55a0d5a3d82c",
       "size": 1628
     },
     {
       "mode": "100644",
       "path": ".github/workflows/container.yml",
-      "sha256": "334c537c9512810b330ee339863428093b35de08e488009b77a9efd59ce7314b",
+      "sha256": "5e61a66ebe281aa6e3242ed0be4fc5a6a92ca9f64e19f33d33a8ac5001d23a9f",
       "size": 7192
     },
     {
@@ -46,8 +46,8 @@
     {
       "mode": "100644",
       "path": ".gitlab-ci.yml",
-      "sha256": "6f6730c1f9fb6cefeaa059eaf5584ea6a5b96c7c3c9e606b91a03816610447e7",
-      "size": 10081
+      "sha256": "412e9ff03228088a0aa54289c08466a82013b95efa1c8b8c0c4d8e7f6567c991",
+      "size": 12670
     },
     {
       "mode": "100644",
@@ -70,14 +70,14 @@
     {
       "mode": "100644",
       "path": "Dockerfile",
-      "sha256": "7678ea397009c09dce8f8dbeda761bd6763b651f90e97e2805722f228acc5743",
-      "size": 3059
+      "sha256": "4999a1b82860a37badc62d1a58965b701638f7805e34a4f587b050a7d75d9443",
+      "size": 3217
     },
     {
       "mode": "100644",
       "path": "Dockerfile.release",
-      "sha256": "dc6355d857a3cc5c9d70f0a5c0f3885dfa8a7b2d0961d6c37c5ad278e9d93482",
-      "size": 2089
+      "sha256": "e14fce56616c6159c31325b520bcffb3ce6fc721e04086521100847d75c92a7b",
+      "size": 2168
     },
     {
       "mode": "100644",
@@ -130,8 +130,8 @@
     {
       "mode": "100644",
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "2f8582cf852c7b02746d09a3f3943ce3153dd6054b5fcacc8cb941c3dd350334",
-      "size": 2599
+      "sha256": "0b5bbd9592359b1d99b3b7046e8fcbe6bc4879d5f940edbb2068e5345809c245",
+      "size": 2930
     },
     {
       "mode": "100644",
@@ -226,8 +226,8 @@
     {
       "mode": "100644",
       "path": "docs/development/build-and-test.md",
-      "sha256": "12e0a6bf857153f24bd32775fd068c5251b06a229fd6c189c45c75379bb33ff2",
-      "size": 2696
+      "sha256": "c6fad36f7d0db6d62af6dc5ca2a7e03e65c87f83e8450eb31ef8ca5e3f0b829e",
+      "size": 2946
     },
     {
       "mode": "100644",
@@ -274,8 +274,8 @@
     {
       "mode": "100644",
       "path": "docs/quick-start.md",
-      "sha256": "b7acf5ddfbc8969798ae5ceac87b4ef5958da456fe3639953b8c33ae1c056a6d",
-      "size": 2060
+      "sha256": "1b93d9a7ccf94fbe8429687fe140c0690cfa31303f78a07010f261dd669c5686",
+      "size": 2255
     },
     {
       "mode": "100644",
@@ -802,7 +802,7 @@
     {
       "mode": "100644",
       "path": "src/PkiProxy.Api/PkiProxy.Api.csproj",
-      "sha256": "5351386c9f96d4f8d2af050684bd26740e5d95b2c3d9d5a9a8cd545a1ec4c80d",
+      "sha256": "2f6b32c2447e8f9ad8058a6b93fc634c60788d1d06a063a5dc4196fef1eb2c37",
       "size": 826
     },
     {
@@ -988,7 +988,7 @@
     {
       "mode": "100644",
       "path": "src/PkiProxy.Api/packages.lock.json",
-      "sha256": "867a804d6f7c461a63bb6be084654bdd850ff18899232662a99d6fd60f05c0a8",
+      "sha256": "3f9b08a3e22d7c8f88aa1e425752a0a27be908363e343a5a06c05d0e50e8d7e8",
       "size": 602
     },
     {
@@ -1306,7 +1306,7 @@
     {
       "mode": "100644",
       "path": "tests/PkiProxy.PublicContractTests/packages.lock.json",
-      "sha256": "63e7b5ada9dd47df891d5c0c4308eb36e40ad4958fdbe70502548eec03c49f77",
+      "sha256": "6778b207c7afdfa335aa43cd1a06cabed551e8016906f81e8d06036838330a8e",
       "size": 758
     },
     {
@@ -1336,7 +1336,7 @@
     {
       "mode": "100755",
       "path": "tools/check-runtime-image-scan.py",
-      "sha256": "2f96623980bd1b7dd26c03b59c9ed0cc02fcc05c4e7b67cec57650cfea31b832",
+      "sha256": "af2ce0c3e2db3487cffaeb32477d44ca6b297b58344977ec59f1d7deb332779b",
       "size": 15198
     },
     {
@@ -1344,6 +1344,66 @@
       "path": "tools/check-semgrep-sarif.py",
       "sha256": "73bef947a0259cf46a4686f07a372a96e43cd19673bacc62411ce9b7bcf47132",
       "size": 2086
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/README.md",
+      "sha256": "cb04ffe06e82abcddc2f741c94db829ea32b7ad0c262e76daa71eed1de7360db",
+      "size": 2567
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/bun.lock",
+      "sha256": "37a063c0bde1436dae056ef31ca42dda361cd3a0f2cac3cea810872800c0dae2",
+      "size": 44861
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/check-environment-scan.py",
+      "sha256": "86fe22625bd3bd148e584799774f284f8f5da0b202477df8cbe9668486700fee",
+      "size": 1759
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/collect-inventory.sh",
+      "sha256": "78443069409d8989ea12cc1d914cd0908c9a9779a803c19073f9b9224af4d16f",
+      "size": 1653
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/install-mermaid.sh",
+      "sha256": "68eda6caab4211ce11f8b2f4347c0588c6b2687d20ab50f93c9818d6724b2fd7",
+      "size": 2411
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/package-lock.json",
+      "sha256": "b65fbe4a7a6b6da5a9a97634bd757a13693239902c07d3ecddb370b46c358f8f",
+      "size": 88777
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/package.json",
+      "sha256": "207df61e37576dd263c280a7a4142d2a1d6498ea3076044f5c9f9d7ea633317d",
+      "size": 208
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/puppeteer-config.json",
+      "sha256": "00522e589f79bdfe7d7be580fe9351a4f7d98b303f36b177df8ad6d3983414bd",
+      "size": 63
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/requirements.txt",
+      "sha256": "05d1baa75495c1439dd042361c948ec5559dec7711d02d42d7d285c0fcab9369",
+      "size": 3050
+    },
+    {
+      "mode": "100644",
+      "path": "tools/docs/test-environment-scan.py",
+      "sha256": "a359fdcf0815b003293a47f8fca5a1e25f47249ede5a020ecfe7c1b9dcfe0824",
+      "size": 2366
     },
     {
       "mode": "100755",
@@ -1378,7 +1438,7 @@
     {
       "mode": "100644",
       "path": "tools/test-dockerhub-workflow.py",
-      "sha256": "5978c7dd11869f83473ec3e0a47a45a1b2ae8bb6d9fdd3accf38d6d25ccaedea",
+      "sha256": "298df6e61017ac20242bfbbc12709dfbdc9d494b53645113ed1365fbf644db21",
       "size": 5057
     },
     {
@@ -1390,8 +1450,8 @@
     {
       "mode": "100755",
       "path": "tools/test-runtime-image-scan.py",
-      "sha256": "0b9362bd48ea22b7e86f69ac78297a79d336af20c60ef80d3be01bc7debd9cbe",
-      "size": 8930
+      "sha256": "c36f21abd3c538351a532fa069bbff7c419700b3eef9f37aa05b6b9a2dc7b09b",
+      "size": 9433
     },
     {
       "mode": "100755",
@@ -1420,5 +1480,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "79dbd7cdb05108edaae2fdcc454a05d7bd4e1ba58774057e946b8d081a06df8f"
+  "treeSha256": "bb43979a201603c4e7b0023d01ba505922683d07b2d7f64e69020f93f72a9123"
 }
