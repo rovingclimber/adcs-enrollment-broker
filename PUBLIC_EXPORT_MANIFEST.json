@@ -70,13 +70,13 @@
     {
       "mode": "100644",
       "path": "Dockerfile",
-      "sha256": "a0ef0cce34142aada52cb81de97914944364aa4d1dae530aa10808ade0396a9a",
+      "sha256": "7678ea397009c09dce8f8dbeda761bd6763b651f90e97e2805722f228acc5743",
       "size": 3059
     },
     {
       "mode": "100644",
       "path": "Dockerfile.release",
-      "sha256": "70ab3748246b5fd59c36c3b6969456e7a538483d1c683ad2a4e35bba906ea13a",
+      "sha256": "dc6355d857a3cc5c9d70f0a5c0f3885dfa8a7b2d0961d6c37c5ad278e9d93482",
       "size": 2089
     },
     {
@@ -1420,5 +1420,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "f25c410fd7e65882e6e175af8fd8bdfaf5fd1c97337755493bc39113aecc4e05"
+  "treeSha256": "79dbd7cdb05108edaae2fdcc454a05d7bd4e1ba58774057e946b8d081a06df8f"
 }
