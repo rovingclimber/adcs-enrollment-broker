@@ -1006,8 +1006,8 @@
     {
       "mode": "100644",
       "path": "tests/PkiProxy.PublicContractTests/BootstrapHostingIntegrationTests.cs",
-      "sha256": "583eee279d71fa471e8e84e4881ded0e220f4e97504904216c22be823446b700",
-      "size": 9105
+      "sha256": "bd1bc4f60fb2842b6d2b8f4744a4f4b8a57b2b41ef6b6011efd2a7d6b0eddacb",
+      "size": 9092
     },
     {
       "mode": "100644",
@@ -1420,5 +1420,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "0ac1dbc11057d15494813800c70e4572141a883f0f520b7f7207aaf8762d4986"
+  "treeSha256": "9afe29a457695a261374c3810a352eeccc206afbaf1241a636c08ad3d5c239b7"
 }

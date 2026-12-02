@@ -88,7 +88,7 @@ internal static class BootstrapHostingIntegrationTests
                      "FactsWriteRequiredGroupSid"
                  })
         {
-            var property = JsonDocument.Parse(serialized).RootElement.GetProperty(field).GetString()!;
+            var property = JsonElement.Parse(serialized).GetProperty(field).GetString()!;
             RejectJson(serialized.Replace($",\"{field}\":\"{property}\"", "",
                     StringComparison.Ordinal),
                 "missing " + field);
