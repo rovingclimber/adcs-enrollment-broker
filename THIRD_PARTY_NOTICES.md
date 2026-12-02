@@ -32,10 +32,14 @@ CI also uses digest-pinned .NET SDK, secret scanning, static analysis,
 dependency scanning, and repository scanning images. These tools build and
 assess the project; they are not bundled into the broker application.
 
-Documentation CI uses MkDocs Material 9.6.20 under the MIT license and Mermaid
-CLI 11.9.0, whose Mermaid dependency is also MIT licensed. Their container
-images are digest pinned, used only to build or validate documentation, and are
-not distributed with the broker runtime.
+Documentation CI uses MkDocs Material 9.8.1 under the MIT license and Mermaid
+CLI 12.2.0, whose Mermaid dependency is also MIT licensed. Exact build-only
+Python and npm dependencies are recorded in tools/docs/requirements.txt and
+tools/docs/package-lock.json. They are installed on digest-pinned build bases;
+Chromium and its native libraries come from signed operating-system packages.
+These tools build or validate documentation and are not distributed with the
+broker runtime. Package-provided notices and the independent environment scans
+describe the full documentation toolchain dependency boundary.
 
 ## Protocol references
 

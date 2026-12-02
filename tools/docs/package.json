@@ -1,0 +1,9 @@
+{
+  "name": "enrollment-broker-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build-time Mermaid diagram validation only",
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "12.2.0"
+  }
+}

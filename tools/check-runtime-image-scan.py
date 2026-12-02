@@ -278,7 +278,7 @@ def main() -> int:
             if values != [expected]:
                 raise ScanError(f"image {suffix} label does not match provenance")
         scanner_version = args.scanner_version.read_text(encoding="utf-8").splitlines()
-        if not scanner_version or re.fullmatch(r"Version:\s+0\.76\.2", scanner_version[0]) is None:
+        if not scanner_version or re.fullmatch(r"Version:\s+0\.77\.0", scanner_version[0]) is None:
             raise ScanError("unexpected Trivy scanner version")
         if "@sha256:" not in args.scanner_reference:
             raise ScanError("scanner image reference is not digest pinned")
@@ -293,7 +293,7 @@ def main() -> int:
                 "configDigest": "sha256:" + config_digest,
                 "archiveSha256": digest(args.image_archive),
             },
-            "scanner": {"reference": args.scanner_reference, "version": "0.76.2"},
+            "scanner": {"reference": args.scanner_reference, "version": "0.77.0"},
             "policy": {"severities": ["HIGH", "CRITICAL"], "osPackages": True, "applicationPackages": True},
             "reportSha256": digest(args.report),
             "blockingVulnerabilities": 0,

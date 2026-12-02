@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-ARG DOTNET_SDK_IMAGE=mcr.microsoft.com/dotnet/sdk:10.0.403-noble@sha256:212fe4cb74627d5adf9817a4088906ae3edff1bd853bb27565d4b46731efe61e
+ARG DOTNET_SDK_IMAGE=mcr.microsoft.com/dotnet/sdk:10.0.404-noble@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb
 ARG DOTNET_RUNTIME_IMAGE=mcr.microsoft.com/dotnet/aspnet@sha256:8f53668f73aeeaa7a97b2306c11c982889bbb9e2f30f2054e791ebc42658aa1c
 ARG SOFTHSM2_VERSION=2.6.1-2.2ubuntu3
 ARG KRB5_VERSION=1.20.1-6ubuntu2.12
@@ -10,7 +10,7 @@ ARG KSTART_VERSION=4.3-1
 FROM ${DOTNET_SDK_IMAGE} AS build
 WORKDIR /src
 RUN apt-get -o Acquire::Retries=0 update \
-    && apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 \
+    && apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 libc6=2.39-0ubuntu8.12 libc-bin=2.39-0ubuntu8.12 perl-base=5.38.2-3.2ubuntu0.7 \
        openssl=3.0.13-0ubuntu3.16 util-linux=2.39.3-9ubuntu6.6 \
        softhsm2=2.6.1-2.2ubuntu3 opensc=0.25.0~rc1-1ubuntu0.2 \
     && rm -rf /var/lib/apt/lists/*
@@ -41,7 +41,7 @@ ARG KSTART_VERSION
 WORKDIR /app
 USER root
 RUN apt-get -o Acquire::Retries=0 update \
-    && DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 \
+    && DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 libc6=2.39-0ubuntu8.12 libc-bin=2.39-0ubuntu8.12 perl-base=5.38.2-3.2ubuntu0.7 \
        "libgssapi-krb5-2=${KRB5_VERSION}" \
        "krb5-user=${KRB5_VERSION}" \
        "libldap2=${LIBLDAP2_VERSION}" \

@@ -144,7 +144,7 @@ jobs:
       - name: Scan the exact local image
         run: >-
           docker run --rm -v /var/run/docker.sock:/var/run/docker.sock
-          aquasec/trivy:0.76.2@sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb
+          aquasec/trivy:0.77.0@sha256:2549d88efbca87517ad102cbd43e741624b5ecd04cb86fa17798774f5a80844c
           image --scanners vuln --pkg-types os,library --severity HIGH,CRITICAL
           --exit-code 1 --no-progress "$LOCAL_IMAGE"
 
