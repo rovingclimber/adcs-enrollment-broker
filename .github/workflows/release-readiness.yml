@@ -11,13 +11,22 @@ permissions:
   actions: read
   contents: read
   security-events: read
+  statuses: write
 
 jobs:
   codeql-results:
+    if: github.ref == 'refs/heads/main'
     name: CodeQL release readiness
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
+      - name: Mark release verification pending
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
+            -f state=pending -f context='CodeQL release readiness' \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --silent
       - name: Check out exact source
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -35,3 +44,15 @@ jobs:
             exit 1
           fi
           python3 tools/check-codeql-release.py
+
+      - name: Report release verification for this commit
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERDICT: ${{ job.status }}
+        run: |
+          state=failure
+          if [ "$VERDICT" = success ]; then state=success; fi
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \
+            -f state="$state" -f context='CodeQL release readiness' \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --silent

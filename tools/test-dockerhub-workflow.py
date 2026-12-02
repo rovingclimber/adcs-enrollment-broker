@@ -54,8 +54,12 @@ def main() -> int:
             "the tag check must verify the exact current main revision after CodeQL completes")
     require("security-events: read" in text and "actions: read" in text and
             "security-events: read" in readiness and "actions: read" in readiness and
-            "write" not in readiness,
-            "release readiness must use only read permissions for analysis and repository metadata")
+            "contents: read" in readiness and readiness.count("statuses: write") == 1 and
+            "write" not in readiness.replace("statuses: write", ""),
+            "release readiness may write only commit statuses")
+    require(readiness.index("-f state=pending") < readiness.index("python3 tools/check-codeql-release.py")
+            < readiness.index('state=failure') and 'if [ "$VERDICT" = success ]; then state=success; fi' in readiness,
+            "the commit status must follow the exact-source gate verdict")
     action_refs = re.findall(r"^\s*uses:\s*([^\s#]+)", text + "\n" + readiness, flags=re.MULTILINE)
     require(action_refs and all(re.fullmatch(r"[^@]+@[0-9a-f]{40}", ref) for ref in action_refs),
             "every GitHub Action must use an immutable commit")
