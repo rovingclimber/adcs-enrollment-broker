@@ -70,13 +70,13 @@
     {
       "mode": "100644",
       "path": "Dockerfile",
-      "sha256": "42389acc42f164978e3991b4d114b4ccd6ef08c56118cf93da3031172f3bb2e0",
+      "sha256": "7678ea397009c09dce8f8dbeda761bd6763b651f90e97e2805722f228acc5743",
       "size": 3059
     },
     {
       "mode": "100644",
       "path": "Dockerfile.release",
-      "sha256": "679753eee0cb0fe350ed173406db68aee1150f6842ce2bed968c138b80835c27",
+      "sha256": "dc6355d857a3cc5c9d70f0a5c0f3885dfa8a7b2d0961d6c37c5ad278e9d93482",
       "size": 2089
     },
     {
@@ -1006,8 +1006,8 @@
     {
       "mode": "100644",
       "path": "tests/PkiProxy.PublicContractTests/BootstrapHostingIntegrationTests.cs",
-      "sha256": "583eee279d71fa471e8e84e4881ded0e220f4e97504904216c22be823446b700",
-      "size": 9105
+      "sha256": "bd1bc4f60fb2842b6d2b8f4744a4f4b8a57b2b41ef6b6011efd2a7d6b0eddacb",
+      "size": 9092
     },
     {
       "mode": "100644",
@@ -1420,5 +1420,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "0ac1dbc11057d15494813800c70e4572141a883f0f520b7f7207aaf8762d4986"
+  "treeSha256": "79dbd7cdb05108edaae2fdcc454a05d7bd4e1ba58774057e946b8d081a06df8f"
 }
