@@ -9,7 +9,7 @@
     <EmbeddedResource Include="DemoConsole/Web/*" LogicalName="DemoConsole.%(Filename)%(Extension)" />
     <Content Remove="DemoConsole/PresentationSchema.json" />
     <EmbeddedResource Include="DemoConsole/PresentationSchema.json" LogicalName="DemoConsole.PresentationSchema.json" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="[10.0.15]" />
-    <PackageReference Include="System.DirectoryServices.Protocols" Version="[10.0.15]" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="[10.0.16]" />
+    <PackageReference Include="System.DirectoryServices.Protocols" Version="[10.0.16]" />
   </ItemGroup>
 </Project>

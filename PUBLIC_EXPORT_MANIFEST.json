@@ -22,7 +22,7 @@
     {
       "mode": "100644",
       "path": ".github/workflows/codeql.yml",
-      "sha256": "647a90d3c2454bf59f91055ae9268e21b5fc4cf70b22d113384b55a0d5a3d82c",
+      "sha256": "7f9f3acc10437b2130abaf15a4b401763d2b90c4ba9cca78492629034a3dc8c8",
       "size": 1628
     },
     {
@@ -46,7 +46,7 @@
     {
       "mode": "100644",
       "path": ".gitlab-ci.yml",
-      "sha256": "412e9ff03228088a0aa54289c08466a82013b95efa1c8b8c0c4d8e7f6567c991",
+      "sha256": "13d6b9c6c8e8b1ba749a9675ee181a1c9e28df5a755619964a554319521bbb41",
       "size": 12670
     },
     {
@@ -70,14 +70,14 @@
     {
       "mode": "100644",
       "path": "Dockerfile",
-      "sha256": "4999a1b82860a37badc62d1a58965b701638f7805e34a4f587b050a7d75d9443",
-      "size": 3217
+      "sha256": "1d6b11258ffc8ef921c7e733d541735f55e319be7d1aefabaf69db6d24f11244",
+      "size": 3471
     },
     {
       "mode": "100644",
       "path": "Dockerfile.release",
-      "sha256": "e14fce56616c6159c31325b520bcffb3ce6fc721e04086521100847d75c92a7b",
-      "size": 2168
+      "sha256": "2714b4fcc2c79f7b285ca4d21f4c8c29d3bcd9a53b4e250c8457abf8fcbd578b",
+      "size": 2422
     },
     {
       "mode": "100644",
@@ -802,7 +802,7 @@
     {
       "mode": "100644",
       "path": "src/PkiProxy.Api/PkiProxy.Api.csproj",
-      "sha256": "2f6b32c2447e8f9ad8058a6b93fc634c60788d1d06a063a5dc4196fef1eb2c37",
+      "sha256": "736156cbfbaa789cf23fa967cc3f47c72864921fb743cf625339a6b43d7e886f",
       "size": 826
     },
     {
@@ -988,7 +988,7 @@
     {
       "mode": "100644",
       "path": "src/PkiProxy.Api/packages.lock.json",
-      "sha256": "3f9b08a3e22d7c8f88aa1e425752a0a27be908363e343a5a06c05d0e50e8d7e8",
+      "sha256": "cad964c51de3709028a1d4443fb30b5d2567e607a5e9bf6dacb20cd46fe1a423",
       "size": 602
     },
     {
@@ -1306,7 +1306,7 @@
     {
       "mode": "100644",
       "path": "tests/PkiProxy.PublicContractTests/packages.lock.json",
-      "sha256": "6778b207c7afdfa335aa43cd1a06cabed551e8016906f81e8d06036838330a8e",
+      "sha256": "528003db0754cae90f9cfbf2c6d504436a225bd949a295ddee5d201397e135dc",
       "size": 758
     },
     {
@@ -1354,8 +1354,8 @@
     {
       "mode": "100644",
       "path": "tools/docs/bun.lock",
-      "sha256": "37a063c0bde1436dae056ef31ca42dda361cd3a0f2cac3cea810872800c0dae2",
-      "size": 44861
+      "sha256": "8946bc0420898630948c6ebf62260b3bda4e66082c1327a266bedfc3c364990f",
+      "size": 44860
     },
     {
       "mode": "100644",
@@ -1372,14 +1372,14 @@
     {
       "mode": "100644",
       "path": "tools/docs/install-mermaid.sh",
-      "sha256": "68eda6caab4211ce11f8b2f4347c0588c6b2687d20ab50f93c9818d6724b2fd7",
-      "size": 2411
+      "sha256": "cc9c048b40050bd7e48875a4c5b39d7f8774147c6cac391a961380f11cd0f603",
+      "size": 2412
     },
     {
       "mode": "100644",
       "path": "tools/docs/package-lock.json",
-      "sha256": "b65fbe4a7a6b6da5a9a97634bd757a13693239902c07d3ecddb370b46c358f8f",
-      "size": 88777
+      "sha256": "ea248e18138690aecc5c54ba14cab01a2f7c83dc5a0fd73bfd3812a3addfd65b",
+      "size": 88775
     },
     {
       "mode": "100644",
@@ -1480,5 +1480,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "f8c796e9ab047c0182133d1fde8c711c299977d7fd00899373c8ca3153b8b449"
+  "treeSha256": "06fd31d9011c31afb0b53615d6293e1b3b2a1bcf58b8d5c6ee25454408a8b63e"
 }
