@@ -53,3 +53,22 @@ Use the root `RELEASE_CHECKLIST.md` for every candidate. A changed file,
 dependency, manifest, pipeline input, or generated artifact creates a new
 candidate and invalidates earlier approval.
 
+
+## Continuous security checks
+
+The daily read-only security workflow runs at 05:17 UTC and can also be
+started manually. OSV checks application, test and documentation locks.
+Trivy checks the published linux/amd64 latest image for High and Critical
+findings. Investigate failed runs before cutting a release.
+
+The container workflow runs TruffleHog on Git history and every saved image
+layer before registry login. Credential verification is disabled. Scanner
+errors, incomplete reports and new matches fail the build. Each exception
+binds a detector, path and SHA-256 of a reviewed match. The current exceptions
+cover documentation hashes, Microsoft runtime binaries and Ubuntu package
+metadata. Never add a credential to the exception list.
+
+The full GitLab assurance pipeline also runs the upstream Semgrep C# language
+and .NET security rules alongside the project rules. The scanner downloads
+a checksum-pinned archive from the Semgrep rules repository. Its rules are
+used during CI only and remain subject to the Semgrep Rules License.

@@ -1,0 +1,35 @@
+name: Published security rescan
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dependencies:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Audit locked application, test and documentation dependencies
+        run: |
+          docker run --rm -v "$PWD:/src:ro" -w /src \
+            ghcr.io/google/osv-scanner:v2.7.1@sha256:bc10cae80da100d32572aea48cfc48e592be9adc4a8b0820fd5d2c2db71f9446 \
+            scan source --lockfile src/PkiProxy.Api/packages.lock.json \
+            --lockfile tests/PkiProxy.PublicContractTests/packages.lock.json \
+            --lockfile tools/docs/package-lock.json --lockfile tools/docs/requirements.txt
+
+  published-image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Scan the currently published Linux image with fresh vulnerability data
+        run: |
+          docker run --rm aquasec/trivy:0.77.0@sha256:2549d88efbca87517ad102cbd43e741624b5ecd04cb86fa17798774f5a80844c \
+            image --image-src remote --platform linux/amd64 --scanners vuln --pkg-types os,library \
+            --severity HIGH,CRITICAL --exit-code 1 --no-progress rovingclimber/adcs-enrollment-broker:latest
