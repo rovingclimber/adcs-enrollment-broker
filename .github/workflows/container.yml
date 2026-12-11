@@ -11,6 +11,8 @@ on:
       - "src/**"
       - "tests/**"
       - "tools/**"
+      - "security/**"
+      - ".github/workflows/security-rescan.yml"
   push:
     branches: [main]
     paths:
@@ -22,6 +24,8 @@ on:
       - "src/**"
       - "tests/**"
       - "tools/**"
+      - "security/**"
+      - ".github/workflows/security-rescan.yml"
   release:
     types: [published]
 
@@ -52,6 +56,12 @@ jobs:
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check secret detection and scan public history
+        run: |
+          python3 tools/test-secret-scan.py
+          python3 tools/scan-secrets.py --git .
 
       - name: Test CodeQL release verification
         run: python3 tools/test-codeql-release.py
@@ -147,6 +157,13 @@ jobs:
           aquasec/trivy:0.77.0@sha256:2549d88efbca87517ad102cbd43e741624b5ecd04cb86fa17798774f5a80844c
           image --scanners vuln --pkg-types os,library --severity HIGH,CRITICAL
           --exit-code 1 --no-progress "$LOCAL_IMAGE"
+
+      - name: Check every saved image layer before registry login
+        run: |
+          archive=$(mktemp)
+          trap 'rm -f "$archive"' EXIT
+          docker save -o "$archive" "$LOCAL_IMAGE"
+          python3 tools/scan-secrets.py --image "$archive"
 
       - name: Recheck CodeQL before publication
         if: github.event_name == 'release'

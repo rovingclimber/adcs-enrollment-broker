@@ -1,5 +1,5 @@
 {
-  "fileCount": 246,
+  "fileCount": 251,
   "files": [
     {
       "mode": "100644",
@@ -28,14 +28,20 @@
     {
       "mode": "100644",
       "path": ".github/workflows/container.yml",
-      "sha256": "5e61a66ebe281aa6e3242ed0be4fc5a6a92ca9f64e19f33d33a8ac5001d23a9f",
-      "size": 7192
+      "sha256": "c63caecb9978f2c63dad59dc79d150c6c4a5051d85367c0606d5e0162d9f0208",
+      "size": 7797
     },
     {
       "mode": "100644",
       "path": ".github/workflows/release-readiness.yml",
       "sha256": "cd55e0e89206c5ece079a9780cc447d2f40645433ef9c4ca6bd56fe51c4f2470",
       "size": 1964
+    },
+    {
+      "mode": "100644",
+      "path": ".github/workflows/security-rescan.yml",
+      "sha256": "f4c6a681bdea88493c08fb039e25ec7a72a73eb0e6ced2856f585d59b25dcb3c",
+      "size": 1353
     },
     {
       "mode": "100644",
@@ -46,8 +52,8 @@
     {
       "mode": "100644",
       "path": ".gitlab-ci.yml",
-      "sha256": "13d6b9c6c8e8b1ba749a9675ee181a1c9e28df5a755619964a554319521bbb41",
-      "size": 12670
+      "sha256": "d8d4f05f05cb5d43208567e7b3618acdc3bd4e1b36bca774ad74bfb3d33c5520",
+      "size": 12869
     },
     {
       "mode": "100644",
@@ -292,8 +298,8 @@
     {
       "mode": "100644",
       "path": "docs/security/release-governance.md",
-      "sha256": "014f2bd171455415a2686396a814694b5028ec674767380f57616f36e0430a50",
-      "size": 3178
+      "sha256": "de082e97798fde2f092276b1a781f12b66dc1f2976d500cb028ea1d378c50c84",
+      "size": 4220
     },
     {
       "mode": "100644",
@@ -372,6 +378,12 @@
       "path": "security/semgrep/pkiproxy-security.yml",
       "sha256": "3fd48c53d5b0512df7fd333a25773d58b4cb1f5666aff6e1c14bce770edc90db",
       "size": 4188
+    },
+    {
+      "mode": "100644",
+      "path": "security/trufflehog.json",
+      "sha256": "a8cd2551a28b66b3e31ecedba0020e114236226732c9f8f2d605026c5fe7f344",
+      "size": 2300
     },
     {
       "mode": "100644",
@@ -1347,6 +1359,12 @@
     },
     {
       "mode": "100644",
+      "path": "tools/community-semgrep.py",
+      "sha256": "970f9ae5e4a97c3a4db0e5081e3dacfe5f99acdc9068f3fff7a8d61cf390ac39",
+      "size": 1896
+    },
+    {
+      "mode": "100644",
       "path": "tools/docs/README.md",
       "sha256": "cb04ffe06e82abcddc2f741c94db829ea32b7ad0c262e76daa71eed1de7360db",
       "size": 2567
@@ -1419,6 +1437,12 @@
     },
     {
       "mode": "100644",
+      "path": "tools/scan-secrets.py",
+      "sha256": "110cef6eb483cedcb092ae617becd53ffadb7b6eb02601be4182c91312588ccf",
+      "size": 4285
+    },
+    {
+      "mode": "100644",
       "path": "tools/test-codeql-release.py",
       "sha256": "9ac13c16fd6d0ce4551d148a227bcd5d44f00f6e3ea2238000ffa7d278021dff",
       "size": 7865
@@ -1454,6 +1478,12 @@
       "size": 9433
     },
     {
+      "mode": "100644",
+      "path": "tools/test-secret-scan.py",
+      "sha256": "f7cbcf1eb2be51af636c48be7f163f8617e2e5687a572b9ba4c68ffb167325fd",
+      "size": 3509
+    },
+    {
       "mode": "100755",
       "path": "tools/test-semgrep-sarif.py",
       "sha256": "eb82fe4beb2281e7e1a7fa147c1e88ecb663dae7c9b2fd2434a7a6cc9e3a61ba",
@@ -1480,5 +1510,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "06fd31d9011c31afb0b53615d6293e1b3b2a1bcf58b8d5c6ee25454408a8b63e"
+  "treeSha256": "84328dca32dbdf56507ad38fecc6be6a3531a1b447a751b5437ad6a9ae3fbd4f"
 }

@@ -113,7 +113,7 @@ release-sast-semgrep:
   extends: .release-assurance
   stage: assurance-scan
   image:
-    name: "semgrep/semgrep:1.187.0-nonroot@sha256:c4f4812643a1e6879b4148710805b88e84446cb7416eb0b0e515bb642c914341"
+    name: "semgrep/semgrep:1.189.0-nonroot@sha256:53864f6c866bafe12fb1563940bae79512eef9fa910c5ffd560cb9465ca3a34e"
     entrypoint: [""]
   variables:
     SEMGREP_SEND_METRICS: "off"
@@ -121,6 +121,7 @@ release-sast-semgrep:
     - sha256sum security/semgrep/pkiproxy-security.yml > semgrep-policy.sha256
     - semgrep scan --config security/semgrep/pkiproxy-security.yml --metrics off --disable-version-check --error --sarif --output semgrep.sarif .
     - python3 tools/check-semgrep-sarif.py semgrep.sarif security/semgrep/pkiproxy-security.yml semgrep-policy.sha256
+    - python3 tools/community-semgrep.py src
   artifacts:
     when: always
     expire_in: 90 days
@@ -220,6 +221,8 @@ release-runtime-evidence:
   script:
     - python3 tools/docs/check-environment-scan.py artifacts/docs/python-environment-trivy.json python
     - python3 tools/docs/check-environment-scan.py artifacts/docs/node-environment-trivy.json node
+    - gzip -dc artifacts/runtime-assurance/runtime-image.tar.gz > /tmp/scan-runtime.tar
+    - python3 tools/scan-secrets.py --image /tmp/scan-runtime.tar
     - 'python3 tools/check-runtime-image-scan.py --report artifacts/runtime-assurance/trivy-runtime-image.json --image-archive artifacts/runtime-assurance/runtime-image.tar.gz --image-digest artifacts/runtime-assurance/runtime-image.digest --provenance artifacts/release/provenance.json --scanner-version artifacts/runtime-assurance/trivy-version.txt --scanner-reference "aquasec/trivy:0.77.0@sha256:2549d88efbca87517ad102cbd43e741624b5ecd04cb86fa17798774f5a80844c" --output artifacts/runtime-assurance/runtime-image-assurance.json'
   artifacts:
     when: always
