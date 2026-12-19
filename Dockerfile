@@ -10,7 +10,7 @@ ARG KSTART_VERSION=4.3-1
 FROM ${DOTNET_SDK_IMAGE} AS build
 WORKDIR /src
 RUN apt-get -o Acquire::Retries=0 update \
-    && apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 libc6=2.39-0ubuntu8.13 libc-bin=2.39-0ubuntu8.13 perl-base=5.38.2-3.2ubuntu0.7 \
+    && apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 libc6=2.39-0ubuntu8.13 libc-bin=2.39-0ubuntu8.13 login=1:4.13+dfsg1-4ubuntu3.4 passwd=1:4.13+dfsg1-4ubuntu3.4 dpkg=1.22.6ubuntu6.7 gcc-14-base=14.2.0-4ubuntu2~24.04.2 libgcc-s1=14.2.0-4ubuntu2~24.04.2 libstdc++6=14.2.0-4ubuntu2~24.04.2 perl-base=5.38.2-3.2ubuntu0.9 \
        openssl=3.0.13-0ubuntu3.18 util-linux=2.39.3-9ubuntu6.7 \
        softhsm2=2.6.1-2.2ubuntu3 opensc=0.25.0~rc1-1ubuntu0.2 \
     && rm -rf /var/lib/apt/lists/*
@@ -41,7 +41,7 @@ ARG KSTART_VERSION
 WORKDIR /app
 USER root
 RUN apt-get -o Acquire::Retries=0 update \
-    && DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 libc6=2.39-0ubuntu8.13 libc-bin=2.39-0ubuntu8.13 perl-base=5.38.2-3.2ubuntu0.7 bsdutils=1:2.39.3-9ubuntu6.7 libblkid1=2.39.3-9ubuntu6.7 libmount1=2.39.3-9ubuntu6.7 libsmartcols1=2.39.3-9ubuntu6.7 libuuid1=2.39.3-9ubuntu6.7 mount=2.39.3-9ubuntu6.7 util-linux=2.39.3-9ubuntu6.7 libzstd1=1.5.5+dfsg2-2ubuntu0.1 tar=1.35+dfsg-3ubuntu0.5 \
+    && DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=0 install -y --no-install-recommends apt=2.8.4ubuntu0.1 libapt-pkg6.0t64=2.8.4ubuntu0.1 libpcre2-8-0=10.42-4ubuntu2.2 libc6=2.39-0ubuntu8.13 libc-bin=2.39-0ubuntu8.13 login=1:4.13+dfsg1-4ubuntu3.4 passwd=1:4.13+dfsg1-4ubuntu3.4 dpkg=1.22.6ubuntu6.7 gcc-14-base=14.2.0-4ubuntu2~24.04.2 libgcc-s1=14.2.0-4ubuntu2~24.04.2 libstdc++6=14.2.0-4ubuntu2~24.04.2 perl-base=5.38.2-3.2ubuntu0.9 bsdutils=1:2.39.3-9ubuntu6.7 libblkid1=2.39.3-9ubuntu6.7 libmount1=2.39.3-9ubuntu6.7 libsmartcols1=2.39.3-9ubuntu6.7 libuuid1=2.39.3-9ubuntu6.7 mount=2.39.3-9ubuntu6.7 util-linux=2.39.3-9ubuntu6.7 libzstd1=1.5.5+dfsg2-2ubuntu0.1 tar=1.35+dfsg-3ubuntu0.5 \
        "libgssapi-krb5-2=${KRB5_VERSION}" \
        "krb5-user=${KRB5_VERSION}" \
        "libldap2=${LIBLDAP2_VERSION}" \

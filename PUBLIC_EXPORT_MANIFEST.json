@@ -52,8 +52,8 @@
     {
       "mode": "100644",
       "path": ".gitlab-ci.yml",
-      "sha256": "d8d4f05f05cb5d43208567e7b3618acdc3bd4e1b36bca774ad74bfb3d33c5520",
-      "size": 12869
+      "sha256": "77e11bd31fe37188cb355683bc53efbe6b2b8c7464421227e65e95c3f60e3a2e",
+      "size": 13460
     },
     {
       "mode": "100644",
@@ -76,14 +76,14 @@
     {
       "mode": "100644",
       "path": "Dockerfile",
-      "sha256": "1d6b11258ffc8ef921c7e733d541735f55e319be7d1aefabaf69db6d24f11244",
-      "size": 3471
+      "sha256": "717486b6ffbc9072d0a93eda75f0dc59b5823dc55b003b83f69d6490c75b7da0",
+      "size": 3845
     },
     {
       "mode": "100644",
       "path": "Dockerfile.release",
-      "sha256": "2714b4fcc2c79f7b285ca4d21f4c8c29d3bcd9a53b4e250c8457abf8fcbd578b",
-      "size": 2422
+      "sha256": "52f141128b40d1d75ca02db3f5837aa0a9c63a18e2cd480232346ded52793f2c",
+      "size": 2609
     },
     {
       "mode": "100644",
@@ -1390,7 +1390,7 @@
     {
       "mode": "100644",
       "path": "tools/docs/install-mermaid.sh",
-      "sha256": "cc9c048b40050bd7e48875a4c5b39d7f8774147c6cac391a961380f11cd0f603",
+      "sha256": "06a391691d955af583bf7678fd25c560dade4f09f69506b0bd0f6572f6f97ade",
       "size": 2412
     },
     {
@@ -1510,5 +1510,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "84328dca32dbdf56507ad38fecc6be6a3531a1b447a751b5437ad6a9ae3fbd4f"
+  "treeSha256": "52308d65f7fa35b55c68960824fab118dd9510b20b1fdd932ea8125c89347ce0"
 }
