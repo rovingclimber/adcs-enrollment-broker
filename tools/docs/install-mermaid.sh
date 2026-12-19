@@ -29,8 +29,8 @@ rm -rf -- /usr/local/lib/node_modules/npm
 rm -f -- /usr/local/bin/npm /usr/local/bin/npx
 apk add --no-cache chromium=158.0.8127.107-r0 libexpat=2.11.0-r0 \
   libxslt=1.1.43-r4 mbedtls3=3.6.8-r0 libcrypto3=3.5.10-r0 libssl3=3.5.10-r0 \
-  libfontenc=1.1.10-r0 libxml2=2.13.9-r5 busybox=1.37.0-r32 \
-  busybox-binsh=1.37.0-r32 ssl_client=1.37.0-r32
+  libfontenc=1.1.10-r0 libxml2=2.13.9-r5 busybox=1.37.0-r35 \
+  busybox-binsh=1.37.0-r35 ssl_client=1.37.0-r35
 cd "$root/tools/docs"
 "$installer/bin/bun" --eval '
 const npm = (await Bun.file("package-lock.json").json()).packages;
