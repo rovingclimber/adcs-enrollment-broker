@@ -52,7 +52,7 @@
     {
       "mode": "100644",
       "path": ".gitlab-ci.yml",
-      "sha256": "77e11bd31fe37188cb355683bc53efbe6b2b8c7464421227e65e95c3f60e3a2e",
+      "sha256": "e1fde4855884dc329aeac9052a7f17d784c1776a3e826c17b88118dc4b181d3a",
       "size": 13460
     },
     {
@@ -76,13 +76,13 @@
     {
       "mode": "100644",
       "path": "Dockerfile",
-      "sha256": "717486b6ffbc9072d0a93eda75f0dc59b5823dc55b003b83f69d6490c75b7da0",
+      "sha256": "97c11f3d5abf15d7f0b7f93c947f77d846b38c862e87ca34cdac19151b4749b9",
       "size": 3845
     },
     {
       "mode": "100644",
       "path": "Dockerfile.release",
-      "sha256": "52f141128b40d1d75ca02db3f5837aa0a9c63a18e2cd480232346ded52793f2c",
+      "sha256": "e25ef89e06e9fbc489bfd4e0b28cf39896dbc67e713333aecd39e3d8720cabeb",
       "size": 2609
     },
     {
@@ -382,7 +382,7 @@
     {
       "mode": "100644",
       "path": "security/trufflehog.json",
-      "sha256": "a8cd2551a28b66b3e31ecedba0020e114236226732c9f8f2d605026c5fe7f344",
+      "sha256": "fa3fe93e4e7ed0a9eddb4dcba5a9bdbe0af40edb5ebabd577e5dd53d8d514620",
       "size": 2300
     },
     {
@@ -1510,5 +1510,5 @@
   ],
   "schemaVersion": 2,
   "sourceHistoryIncluded": false,
-  "treeSha256": "52308d65f7fa35b55c68960824fab118dd9510b20b1fdd932ea8125c89347ce0"
+  "treeSha256": "2b736e0beedb089a14095789373a7457f2049b9150b7fd2567c13cd37d3ab147"
 }
